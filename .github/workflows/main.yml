@@ -17,7 +17,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg
       - name: Recolor dark snake to match the README palette
         run: |
-          sed -i 's/--cs:purple;--ce:#ebedf0;--c0:#ebedf0;--c1:#9be9a8;--c2:#40c463;--c3:#30a14e;--c4:#216e39/--cs:#ff3d00;--ce:#1f1f1f;--c0:#1f1f1f;--c1:#3a4a00;--c2:#6b8a00;--c3:#9fcc00;--c4:#c8ff00/' dist/github-contribution-grid-snake-dark.svg
+          sudo sed -i 's/--cs:purple;--ce:#ebedf0;--c0:#ebedf0;--c1:#9be9a8;--c2:#40c463;--c3:#30a14e;--c4:#216e39/--cs:#ff3d00;--ce:#1f1f1f;--c0:#1f1f1f;--c1:#3a4a00;--c2:#6b8a00;--c3:#9fcc00;--c4:#c8ff00/' dist/github-contribution-grid-snake-dark.svg
       - uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
