@@ -1,224 +1,133 @@
-# 💻 Hey, I'm Sampath <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" />
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=200&section=header&text=Sampath%20Satya%20Saran&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20%7C%20Designer%20%7C%20Creator&descAlignY=55&descAlign=50" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=BTech+CSE+%40+Andhra+University;Builder+%7C+Designer+%7C+Creator;Web+Dev+%7C+Video+Editor+%7C+AI+Builder;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://sampath-dev.is-a.dev/">
+    <img src="assets/hero.png" alt="Sampath Satya Saran — Developer, Designer and Editor. Build. Edit. Create." width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sampath0411&color=6C63FF&style=for-the-badge&label=PROFILE+VIEWS" />
+  <a href="https://sampath-dev.is-a.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-C8FF00?style=for-the-badge&labelColor=0A0A0A&logo=googlechrome&logoColor=0A0A0A" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sampath1904"><img src="https://img.shields.io/badge/LINKEDIN-sampath1904-0A66C2?style=for-the-badge&labelColor=0A0A0A&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/sampath.exe"><img src="https://img.shields.io/badge/INSTAGRAM-%40sampath.exe-E4405F?style=for-the-badge&labelColor=0A0A0A&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:sampathlox@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say_hello-EA4335?style=for-the-badge&labelColor=0A0A0A&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-> BTech CSE Student · Builder · Creator · Designer
+I'm a second-year **B.Tech Computer Science & Engineering** student at **Andhra University, Visakhapatnam** (2025–2029). I build real products solo, design interfaces that feel handcrafted, and edit videos that hold attention — usually all in the same week.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+My favourite place is where **code, design and storytelling** overlap. Lately that means AI-first web tools, 3D maps, motion design, and shipping ideas before they get stuck in a notes app.
 
-## 🧑‍💻 About Me
+| Right now | Open to | Based in |
+| :--- | :--- | :--- |
+| Shipping AI-first web apps, sharpening UI/UX and editing short-form video. | **Web development** and **video editing** internships — remote or part-time. | Visakhapatnam, India · IST (UTC+5:30) |
 
-I'm a second-year **B.Tech Computer Science & Engineering** student at **Andhra University, Visakhapatnam** (2025–2029). I build real products solo using AI tools, combine design with development, and create content across multiple platforms.
+## 01 / Selected work
 
-I'm into animated UI/UX, original branding, and a handcrafted aesthetic — basically, nothing generic.
+Four things I've shipped recently — all live, so go click around.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://kineticcaptions.vercel.app/"><img src="assets/work-kinetic.png" alt="Kinetic — AI caption studio for talking videos" width="100%" /></a>
+  <h3>Kinetic</h3>
+  <p>Telugu-first AI caption studio that turns talking videos into motion-captioned reels — <b>77 live text-FX styles</b>, right in the browser.</p>
+  <p><code>JavaScript</code> <code>Gemini</code> <code>Cloudflare</code><br><a href="https://kineticcaptions.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sampath0411/kinetic"><b>Source ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://ps-26011-3-d-building-map.vercel.app/"><img src="assets/work-aeroview.png" alt="AERO-VIEW — 3D ULPIN vertical property mapper" width="100%" /></a>
+  <h3>AERO-VIEW / 3D ULPIN</h3>
+  <p>Our Smart India Hackathon 2026 idea: a 3D property mapper that gives every floor and unit its own ULPIN — one map for addresses, utilities and emergency response.</p>
+  <p><code>Next.js</code> <code>CesiumJS</code> <code>PostGIS</code> <code>TypeScript</code><br><a href="https://ps-26011-3-d-building-map.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://sampath-dev.is-a.dev/projects/aero-view"><b>Case study ↗</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://watchify-pink.vercel.app/"><img src="assets/work-watchify.png" alt="Watchify — a movie tracker with a quiz" width="100%" /></a>
+  <h3>Watchify</h3>
+  <p>A movie tracker with a backbone: pass a three-question quiz to earn a place on your <i>Watched</i> list, share a wrapped card, and let friends try to catch you out.</p>
+  <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>TMDB</code><br><a href="https://watchify-pink.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sampath0411/Watchify"><b>Source ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://resumepulse-zeta.vercel.app/"><img src="assets/work-resumepulse.png" alt="ResumePulse — ATS-friendly resume builder" width="100%" /></a>
+  <h3>ResumePulse</h3>
+  <p>An ATS-friendly resume builder with a live preview, an ATS compatibility indicator and a clean multi-step flow from blank page to polished PDF.</p>
+  <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code><br><a href="https://resumepulse-zeta.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/Sampath0411/Resumepulse"><b>Source ↗</b></a></p>
+</td>
+</tr>
+</table>
 
-## 🚀 Projects
+### More builds
 
-| Project | Description | Tech |
-|---|---|---|
-| **ResumePlus / ResumePulse** | ATS-friendly resume builder | HTML, CSS, JS |
-| **Social Media Platform** | Instagram-like platform | JavaScript |
-| **Tony** | Multi-language voice assistant (offline + online) | Python |
-| **EventFlow** | Event creation & registration platform with QR codes, CSV export, dual roles | HTML, JS, localStorage |
-| **Trackr** | PWA expense tracker | PWA, JS |
-| **AU Faculty Portal** | Smart attendance, analytics, instant letter generator (hackathon demo) | HTML, CSS, JS |
+- **[GatePass](https://github.com/Sampath0411/gatepass)** · [Live ↗](https://firebase-port.vercel.app/) — QR entry passes for college fests. First scan goes green, every repeat goes red at every gate. `JavaScript` · `Firebase` · `QR`
+- **[Glance for Windows](https://github.com/Sampath0411/glance-windows)** — On-device face unlock for Windows 11, built with Python, PySide6 and ONNX Runtime — face data never leaves your PC. `Python` · `ONNX` · `Windows`
+- **[AgriShield AI](https://github.com/Sampath0411/agrishield-ai)** · [Live ↗](https://agrishield-landing.vercel.app/) — Rice disease detection and a multilingual farmer assistant with 97.8% accuracy. `Next.js` · `FastAPI` · `TensorFlow`
+- **[Student Attendance](https://github.com/Sampath0411/studentattendance-io)** · [Live ↗](https://student-attendance-ef3.pages.dev/) — Phone-first attendance PWA + native Android app for students, class reps and admins. `React` · `Kotlin` · `Supabase`
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+## 02 / The toolbox
 
-## 📌 Featured Repos
+What I reach for to build, design, edit and ship.
 
-<p align="center">
-  <a href="https://github.com/Sampath0411/Resumepulse"><img src="https://img.shields.io/badge/Resumepulse-HTML-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-  <a href="https://github.com/Sampath0411/OpenJarvis"><img src="https://img.shields.io/badge/OpenJarvis-Python-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-  <a href="https://github.com/Sampath0411/SIH"><img src="https://img.shields.io/badge/SIH-TypeScript-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-  <a href="https://github.com/Sampath0411/glance-windows"><img src="https://img.shields.io/badge/glance--windows-Face_Unlock-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-  <a href="https://github.com/Sampath0411/CSSE-Super-Students"><img src="https://img.shields.io/badge/CSSE--Super--Students-TypeScript-6C63FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-</p>
+<table>
+<tr>
+<td width="21%"><b>BUILD</b><br><sub>apps, APIs &amp; AI</sub></td>
+<td>
+<img src="https://img.shields.io/badge/TypeScript-1A1A1A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-1A1A1A?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" /> <img src="https://img.shields.io/badge/Java-1A1A1A?style=flat-square&logo=openjdk&logoColor=F2F2EC" alt="Java" /> <img src="https://img.shields.io/badge/Next.js-1A1A1A?style=flat-square&logo=nextdotjs&logoColor=F2F2EC" alt="Next.js" /> <img src="https://img.shields.io/badge/React-1A1A1A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Node.js-1A1A1A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /> <img src="https://img.shields.io/badge/FastAPI-1A1A1A?style=flat-square&logo=fastapi&logoColor=00A98F" alt="FastAPI" /> <img src="https://img.shields.io/badge/Supabase-1A1A1A?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/Firebase-1A1A1A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+</td>
+</tr>
+<tr>
+<td><b>DESIGN &amp; MOTION</b><br><sub>interfaces, graphics &amp; video</sub></td>
+<td>
+<img src="https://img.shields.io/badge/Figma-1A1A1A?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" /> <img src="https://img.shields.io/badge/Photoshop-1A1A1A?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" /> <img src="https://img.shields.io/badge/Illustrator-1A1A1A?style=flat-square&logo=adobeillustrator&logoColor=FF9A00" alt="Illustrator" /> <img src="https://img.shields.io/badge/Canva-1A1A1A?style=flat-square&logo=canva&logoColor=00C4CC" alt="Canva" /> <img src="https://img.shields.io/badge/Premiere_Pro-1A1A1A?style=flat-square&logo=adobepremierepro&logoColor=9999FF" alt="Premiere Pro" /> <img src="https://img.shields.io/badge/After_Effects-1A1A1A?style=flat-square&logo=adobeaftereffects&logoColor=9999FF" alt="After Effects" /> <img src="https://img.shields.io/badge/DaVinci_Resolve-1A1A1A?style=flat-square&logo=davinciresolve&logoColor=F2F2EC" alt="DaVinci Resolve" /> <img src="https://img.shields.io/badge/CapCut-1A1A1A?style=flat-square&logo=capcut&logoColor=F2F2EC" alt="CapCut" />
+</td>
+</tr>
+<tr>
+<td><b>SHIP &amp; COLLAB</b><br><sub>tools I build and work in</sub></td>
+<td>
+<img src="https://img.shields.io/badge/Git-1A1A1A?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=flat-square&logo=github&logoColor=F2F2EC" alt="GitHub" /> <img src="https://img.shields.io/badge/Linux-1A1A1A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" /> <img src="https://img.shields.io/badge/Vercel-1A1A1A?style=flat-square&logo=vercel&logoColor=F2F2EC" alt="Vercel" /> <img src="https://img.shields.io/badge/Cloudflare-1A1A1A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" /> <img src="https://img.shields.io/badge/Google_Cloud-1A1A1A?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
+</td>
+</tr>
+</table>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+## 03 / GitHub, in numbers
 
-## 🏆 Achievements
-
-- 🇮🇳 **Smart India Hackathon 2026** — submitted idea *3D ULPIN* (PS 26011) with team **LimitlessLabs**
-- 🏫 Built the **AU Faculty Portal** (smart attendance, analytics, instant letter generator) as a hackathon demo
-- 🚀 Shipped multiple solo products across web, PWA and Python, from resume builders to a voice assistant
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 🛠️ Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Context API](https://img.shields.io/badge/Context--API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Deno JS](https://img.shields.io/badge/Deno-000000?style=for-the-badge&logo=deno&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Adobe Creative Cloud](https://img.shields.io/badge/Creative_Cloud-DA1F26?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 📈 Skill Levels
-
-```
-HTML/CSS     ████████████████░░░░  80%
-JavaScript   ██████████████░░░░░░  70%
-Python       ████████████░░░░░░░░  60%
-UI/UX Design ███████████████░░░░░  75%
-Video Edit   ██████████████░░░░░░  70%
-C/C++        █████████░░░░░░░░░░░  45%
-```
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 💼 Open to Opportunities
+Consistency over intensity. A live look at what I've been shipping.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🚀_AVAILABLE_FOR-PART--TIME_%26_REMOTE_INTERNSHIPS-6C63FF?style=for-the-badge&labelColor=0d1117" />
-</p>
-
-> 💬 I'm actively looking for **web development** and **video editing** internships — remote/work-from-home preferred. Feel free to reach out!
-
----
-
-| Platform | Handle | Niche |
-|---|---|---|
-| Instagram | [@samxeditz.56](https://instagram.com/samxeditz.56) | Video editing content |
-| Instagram | [@\_exotic\_sampath.56](https://instagram.com/_exotic_sampath.56) | Personal |
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sampath1904" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Sampath0411" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/samxeditz.56" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:sampathlox@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sampath1904" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-6C63FF?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
-  <a href="https://internshala.com" target="_blank">
-    <img src="https://img.shields.io/badge/Internshala-00A550?style=for-the-badge&logo=briefcase&logoColor=white" />
-  </a>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 📬 Contact
-
-<p align="center">
-  <a href="mailto:sampathlox@gmail.com"><img src="https://img.shields.io/badge/Email-sampathlox%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/sampath1904"><img src="https://img.shields.io/badge/LinkedIn-sampath1904-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/samxeditz.56"><img src="https://img.shields.io/badge/Instagram-%40samxeditz.56-6C63FF?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sampath0411&theme=github_dark&bg_color=0A0A0A&title_color=F2F2EC&text_color=9A9A94&icon_color=C8FF00&border_color=2A2A2A&chart_color=C8FF00" alt="Sampath's GitHub profile summary" width="100%" />
 </p>
 
 <p align="center">
-  <b>Got a project, an internship, or an idea? Drop me a mail, I reply fast.</b><br/>
-  Open for web development and video editing work, remote preferred.
+  <img src="https://streak-stats.demolab.com?user=Sampath0411&background=0A0A0A&border=2A2A2A&border_radius=18&stroke=2A2A2A&ring=C8FF00&fire=FF3D00&currStreakNum=F2F2EC&currStreakLabel=C8FF00&sideNums=F2F2EC&sideLabels=9A9A94&dates=8A8A84&card_width=820" alt="Sampath's GitHub streak" width="100%" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
+### 🐍 Hungry for commits?
 
-## 📌 Currently
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg" alt="A snake eating Sampath's GitHub contribution graph" width="100%" />
+  </picture>
+</p>
 
-- 🎓 2nd year BTech CSE @ Andhra University
-- 🔍 Looking for **part-time / work-from-home internships** (web dev, video editing)
-- 🛠️ Building and shipping projects with AI tools
-- 📱 Creating tech content on Instagram
+## 04 / Beyond the terminal
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 🎧 On Repeat
+- 🏆 **Smart India Hackathon 2026** — pitched **3D ULPIN** (PS 26011) with team **LimitlessLabs**, then turned the idea into the live AERO-VIEW demo.
+- 🏫 **AU Faculty Portal** — built a hackathon demo with smart attendance, analytics and an instant letter generator.
+- ⚡ **Range over niche** — shipped across web, AI, PWA, Android and Windows, from caption tools to face unlock.
+- 🎬 **Creator mode** — edits, reels and tech content on [Instagram](https://instagram.com/sampath.exe).
 
 <p align="center">
   <a href="https://open.spotify.com/track/2AX5E86cn9n2dgioZEjirI">
-    <img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0247066a9aac4e3493fe5b8677" alt="Golden Brown by The Stranglers" width="120" />
-  </a>
-  <br />
-  <a href="https://open.spotify.com/track/2AX5E86cn9n2dgioZEjirI">
-    <img src="https://img.shields.io/badge/Listen%20on-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen to Golden Brown on Spotify" />
-  </a>
+    <img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0247066a9aac4e3493fe5b8677" alt="Golden Brown by The Stranglers" width="132" />
+  </a><br>
+  <sub><b>ON REPEAT</b> &nbsp;·&nbsp; Golden Brown — The Stranglers &nbsp;·&nbsp; <a href="https://open.spotify.com/track/2AX5E86cn9n2dgioZEjirI">Listen on Spotify ↗</a></sub>
 </p>
 
-<p align="center"><sub>🎵 Golden Brown — The Stranglers · Click to listen on Spotify</sub></p>
+## 05 / Let's build something
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 📊 GitHub Stats
+I'm actively looking for **web development** and **video editing** internships — remote or part-time, where I can ship real work and learn from people who care about craft. Got a project, a role, or just a wild idea? My inbox is open.
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Sampath0411&theme=tokyonight&hide_border=true" />
+  <a href="mailto:sampathlox@gmail.com"><b>sampathlox@gmail.com</b></a> &nbsp;·&nbsp; <a href="https://sampath-dev.is-a.dev/"><b>sampath-dev.is-a.dev</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sampath1904"><b>LinkedIn</b></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Sampath0411?style=for-the-badge&logo=github&color=6C63FF&labelColor=0d1117" />
-  <img src="https://img.shields.io/github/last-commit/Sampath0411/Sampath0411?style=for-the-badge&color=6C63FF&labelColor=0d1117" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/6C63FF/Sampath0411" alt="contribution chart" width="100%" />
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-
-## 🏙️ GitHub Skyline
-
-<p align="center">
-  <a href="https://skyline.github.com/Sampath0411/2025" target="_blank">
-    <img src="https://img.shields.io/badge/View%20My%20GitHub%20Skyline%203D-6C63FF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-> 🏙️ Check out my **[GitHub Skyline 2025](https://skyline.github.com/Sampath0411/2025)** — a 3D model of my contribution graph!
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake-dark.svg" alt="snake gif" />
-</p>
-
----
-
-*Built with passion. Shipped with AI. ⚡*
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" />
-</p>
+<p align="center"><sub><b>BUILD / EDIT / CREATE</b> — built with intent, shipped with AI.</sub></p>
