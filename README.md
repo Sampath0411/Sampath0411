@@ -102,9 +102,9 @@ Consistency over intensity. A live look at what I've been shipping.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg" alt="A snake eating Sampath's GitHub contribution graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/Sampath0411/Sampath0411/output/github-contribution-grid-snake.svg?v=2" alt="A snake eating Sampath's GitHub contribution graph" width="100%" />
   </picture>
 </p>
 
